@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Python Developer Banner">
+  <img src="assets/Sibipriyan V A Developer Portfolio Banner.png" width="100%" alt="Python Developer Banner">
 </p>
 # 👋 Hi, I'm Sibipriyan V A
 
