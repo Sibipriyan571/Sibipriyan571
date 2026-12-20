@@ -2,7 +2,9 @@
 
 ### 🐍 Python Developer | Django | SQL | Backend Development
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=false&vCenter=true&width=650&lines=Python+Developer;Django+Backend+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00BFFF\&center=false\&vCenter=true\&width=650\&lines=Python+Developer;Django+Backend+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies)" alt="Typing introduction" />
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&width=650&lines=Python+Developer;Django+Backend+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies" alt="Typing introduction">
+</p>
 
 I'm a Computer Science graduate passionate about software development, backend engineering, and building practical applications.
 
@@ -25,17 +27,21 @@ I enjoy turning ideas into working applications, solving problems through progra
 
 ### Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" alt="Python, JavaScript, HTML and CSS"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Programming languages">
+</p>
 
 ### Frameworks & Databases
 
-\<p> \<img src="[https://skillicons.dev/icons?i=django,sqlite,mysql](https://skillicons.dev/icons?i=django,sqlite,mysql)" alt="Django, SQLite and MySQL"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=django,sqlite,mysql" alt="Frameworks and databases">
+</p>
 
-### Tools & Technologies
+### Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" alt="Git, GitHub and VS Code"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools">
+</p>
 
 ---
 
@@ -43,7 +49,7 @@ I enjoy turning ideas into working applications, solving problems through progra
 
 ### 🔥 Jobs360 – Smart Job Listing Platform
 
-A Django-based job listing platform designed to help job seekers discover relevant IT opportunities through smart filtering and job-matching features.
+A Django-based job listing platform designed to help job seekers discover relevant IT opportunities.
 
 **Key Features**
 
@@ -56,11 +62,9 @@ A Django-based job listing platform designed to help job seekers discover releva
 - ✅ Eligibility Checker
 - 🔔 Personalized Job Alerts
 
-**Technologies Used**
+**Technologies:** Python, Django, HTML, CSS, JavaScript, SQLite, SQL.
 
-`Python` `Django` `HTML` `CSS` `JavaScript` `SQLite` `SQL`
-
-🔗 [**Explore Jobs360 Repository**](https://github.com/Sibipriyan571/Jobs360)
+[🚀 Explore Jobs360](https://github.com/Sibipriyan571/Jobs360)
 
 ---
 
@@ -78,41 +82,40 @@ A Django-based job listing platform designed to help job seekers discover releva
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Sibipriyan571&show_icons=true&theme=github_dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Sibipriyan571\&show_icons=true\&theme=github_dark\&hide_border=true\&count_private=true)" alt="GitHub statistics"/>
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sibipriyan571&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sibipriyan571\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most used languages"/>
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sibipriyan571&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sibipriyan571&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages">
+</p>
 
-\<p align="center">
-\<img src="[https://streak-stats.demolab.com?user=Sibipriyan571&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=Sibipriyan571\&theme=github-dark-blue\&hide_border=true)" alt="GitHub contribution streak"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sibipriyan571&theme=github-dark-blue&hide_border=true" alt="GitHub streak">
+</p>
 
 ---
 
 ## 🏆 Contribution Activity
 
-\<p align="center">
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sibipriyan571&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sibipriyan571\&theme=github-compact\&hide_border=true)" width="100%" alt="GitHub contribution activity"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sibipriyan571&theme=github-compact&hide_border=true" width="100%" alt="Contribution activity">
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p>
-\<a href="mailto\:vasibipriyan2004\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-\</a>
-\<a href="[https://github.com/Sibipriyan571](https://github.com/Sibipriyan571)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-\</a>
-\</p>
+<p>
+  <a href="mailto:vasibipriyan2004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
+  <a href="https://github.com/Sibipriyan571">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
 
 ---
 
 ### 💬 Developer Mindset
 
-> "Code. Learn. Build. Improve. Repeat."
+> Code. Learn. Build. Improve. Repeat.
 
 ⭐ Thanks for visiting my GitHub profile!
-
