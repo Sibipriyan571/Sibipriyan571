@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Python Developer Banner">
+</p>
 # 👋 Hi, I'm Sibipriyan V A
 
 ### 🐍 Python Developer | Django | SQL | Backend Development
